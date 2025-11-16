@@ -1,0 +1,30 @@
+{
+  "injuries": {
+    "2544": {
+      "status": "questionable",
+      "injury": "Left ankle soreness",
+      "description": "Day-to-day. Game-time decision. May have limited minutes if he plays.",
+      "severity": "minor",
+      "expected_return": null,
+      "last_updated": "2025-11-03"
+    },
+    "201939": {
+      "status": "probable",
+      "injury": "Knee soreness",
+      "description": "Expected to play. Minor issue that shouldn't limit production.",
+      "severity": "minor",
+      "expected_return": null,
+      "last_updated": "2025-11-03"
+    },
+    "203999": {
+      "status": "probable",
+      "injury": "Wrist soreness",
+      "description": "Expected to play. Minor issue.",
+      "severity": "minor",
+      "expected_return": null,
+      "last_updated": "2025-11-03"
+    }
+  },
+  "notes": "This is a sample injury database. In production, you can: 1) Update this file manually, 2) Integrate with other APIs, 3) Web scrape from injury reports (with proper permissions)"
+}
+

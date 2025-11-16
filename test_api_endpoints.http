@@ -1,0 +1,45 @@
+### Backend API Testing
+### Use with REST Client extension in VS Code or similar tool
+
+@baseUrl = http://localhost:8000
+
+### 1. Health Check
+GET {{baseUrl}}/health
+Content-Type: application/json
+
+### 2. Root Endpoint
+GET {{baseUrl}}/
+Content-Type: application/json
+
+### 3. Today's Games
+GET {{baseUrl}}/api/games/today
+Content-Type: application/json
+
+### 4. Player Projection - LeBron James
+GET {{baseUrl}}/api/projections/player/LeBron James?stat_type=points
+Content-Type: application/json
+
+### 5. Player Projection - Stephen Curry
+GET {{baseUrl}}/api/projections/player/Stephen Curry?stat_type=points
+Content-Type: application/json
+
+### 6. Accuracy Dashboard
+GET {{baseUrl}}/api/accuracy/dashboard
+Content-Type: application/json
+
+### 7. Accuracy Metrics (Last 30 days)
+GET {{baseUrl}}/api/accuracy/metrics?days=30
+Content-Type: application/json
+
+### 8. Today's Projections
+GET {{baseUrl}}/api/projections/today
+Content-Type: application/json
+
+### 9. Player Injury Status
+GET {{baseUrl}}/api/injuries/player/LeBron James
+Content-Type: application/json
+
+### 10. Today's Injuries
+GET {{baseUrl}}/api/injuries/today
+Content-Type: application/json
+

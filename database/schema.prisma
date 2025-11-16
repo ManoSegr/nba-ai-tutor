@@ -1,0 +1,398 @@
+// This is your Prisma schema file
+// Learn more: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ============================================
+// USER MANAGEMENT
+// ============================================
+
+model User {
+  id            String    @id @default(cuid())
+  email         String    @unique
+  name          String?
+  avatar        String?
+  basketballIQ  Int       @default(0)
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  
+  // Relations
+  favorites     Favorite[]
+  activities    UserActivity[]
+  quizResults   QuizResult[]
+  
+  @@map("users")
+}
+
+// ============================================
+// NBA DATA
+// ============================================
+
+model Team {
+  id            String    @id @default(cuid())
+  nbaId         Int       @unique
+  name          String
+  abbreviation  String    @unique
+  city          String
+  conference    String
+  division      String
+  logo          String?
+  
+  // Relations
+  homePlayers   Player[]  @relation("HomeTeam")
+  awayPlayers   Player[]  @relation("AwayTeam")
+  homeGames     Game[]    @relation("HomeTeam")
+  awayGames     Game[]    @relation("AwayTeam")
+  
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  
+  @@map("teams")
+}
+
+model Player {
+  id            String    @id @default(cuid())
+  nbaId         Int       @unique
+  firstName     String
+  lastName      String
+  position      String
+  jerseyNumber  String?
+  height        String?
+  weight        String?
+  
+  // Team relation
+  teamId        String
+  team          Team      @relation("HomeTeam", fields: [teamId], references: [id])
+  
+  // Stats
+  ppg           Float?    // Points per game
+  apg           Float?    // Assists per game
+  rpg           Float?    // Rebounds per game
+  
+  // Relations
+  projections   Projection[]
+  
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  
+  @@map("players")
+}
+
+model Game {
+  id            String    @id @default(cuid())
+  nbaId         Int       @unique
+  
+  // Teams
+  homeTeamId    String
+  homeTeam      Team      @relation("HomeTeam", fields: [homeTeamId], references: [id])
+  awayTeamId    String
+  awayTeam      Team      @relation("AwayTeam", fields: [awayTeamId], references: [id])
+  
+  // Game details
+  gameDate      DateTime
+  status        GameStatus @default(SCHEDULED)
+  homeScore     Int?
+  awayScore     Int?
+  quarter       Int?
+  timeRemaining String?
+  
+  // Stadium
+  arena         String?
+  city          String?
+  
+  // Relations
+  projections   Projection[]
+  narratives    Narrative[]
+  
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  
+  @@index([gameDate])
+  @@index([status])
+  @@map("games")
+}
+
+enum GameStatus {
+  SCHEDULED
+  LIVE
+  FINAL
+  POSTPONED
+  CANCELLED
+}
+
+// ============================================
+// PROJECTIONS & ANALYTICS
+// ============================================
+
+model Projection {
+  id            String    @id @default(cuid())
+  
+  // Related entities
+  gameId        String
+  game          Game      @relation(fields: [gameId], references: [id])
+  playerId      String
+  player        Player    @relation(fields: [playerId], references: [id])
+  
+  // Projection details
+  statType      StatType
+  line          Float     // e.g., 27.5 points
+  probability   Float     // e.g., 0.73 (73%)
+  confidence    ConfidenceLevel
+  
+  // Outcome (after game)
+  outcome       ProjectionOutcome?
+  actualValue   Float?
+  
+  // Relations
+  explanation   Explanation?
+  factors       ProjectionFactor[]
+  
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  
+  @@index([gameId])
+  @@index([playerId])
+  @@index([statType])
+  @@map("projections")
+}
+
+enum StatType {
+  POINTS
+  ASSISTS
+  REBOUNDS
+  THREE_POINTERS
+  STEALS
+  BLOCKS
+  TURNOVERS
+  MINUTES
+}
+
+enum ConfidenceLevel {
+  VERY_LOW    // < 55%
+  LOW         // 55-65%
+  MODERATE    // 65-75%
+  HIGH        // 75-85%
+  VERY_HIGH   // > 85%
+}
+
+enum ProjectionOutcome {
+  HIT         // Projection was correct
+  MISS        // Projection was wrong
+  PUSH        // Exact line hit
+  PENDING     // Game not finished
+}
+
+model ProjectionFactor {
+  id            String    @id @default(cuid())
+  
+  projectionId  String
+  projection    Projection @relation(fields: [projectionId], references: [id], onDelete: Cascade)
+  
+  // Factor details
+  factorType    FactorType
+  impact        Float     // -1.0 to 1.0 (negative or positive impact)
+  description   String
+  
+  createdAt     DateTime  @default(now())
+  
+  @@map("projection_factors")
+}
+
+enum FactorType {
+  PACE          // Game tempo
+  MATCHUP       // Defensive matchup quality
+  FATIGUE       // Rest days
+  FORM          // Recent performance trend
+  HOME_AWAY     // Home court advantage
+  INJURY        // Injury report impact
+  WEATHER       // (Future: outdoor games)
+  MOTIVATION    // (Future: rivalry, playoffs)
+}
+
+model Explanation {
+  id            String    @id @default(cuid())
+  
+  projectionId  String    @unique
+  projection    Projection @relation(fields: [projectionId], references: [id], onDelete: Cascade)
+  
+  // AI-generated content
+  shortSummary  String    // 1-2 sentences
+  detailedText  String    @db.Text
+  keyPoints     String[]  // Array of bullet points
+  
+  // Learning content
+  concept       String?   // e.g., "pace advantage"
+  conceptExplanation String? @db.Text
+  
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  
+  @@map("explanations")
+}
+
+// ============================================
+// NARRATIVE & STORYTELLING
+// ============================================
+
+model Narrative {
+  id            String    @id @default(cuid())
+  
+  gameId        String
+  game          Game      @relation(fields: [gameId], references: [id])
+  
+  // Story content
+  title         String
+  summary       String    @db.Text
+  fullStory     String    @db.Text
+  
+  // Story metadata
+  tone          NarrativeTone
+  highlights    String[]  // Key moments
+  playerStories String[]  // Individual player narratives
+  
+  // Audio (future)
+  audioUrl      String?
+  audioDuration Int?      // seconds
+  
+  createdAt     DateTime  @default(now())
+  
+  @@index([gameId])
+  @@map("narratives")
+}
+
+enum NarrativeTone {
+  DRAMATIC
+  ANALYTICAL
+  CASUAL
+  EDUCATIONAL
+}
+
+// ============================================
+// LEARNING & GAMIFICATION
+// ============================================
+
+model Concept {
+  id            String    @id @default(cuid())
+  
+  name          String    @unique
+  category      ConceptCategory
+  description   String    @db.Text
+  difficulty    Int       // 1-5
+  
+  // Learning content
+  explanation   String    @db.Text
+  examples      String[]
+  
+  // Relations
+  quizzes       Quiz[]
+  
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  
+  @@map("concepts")
+}
+
+enum ConceptCategory {
+  BASIC_STATS
+  ADVANCED_STATS
+  MATCHUPS
+  GAME_FLOW
+  STRATEGY
+  PLAYER_ANALYSIS
+}
+
+model Quiz {
+  id            String    @id @default(cuid())
+  
+  conceptId     String
+  concept       Concept   @relation(fields: [conceptId], references: [id])
+  
+  question      String
+  options       String[]  // Multiple choice options
+  correctAnswer Int       // Index of correct option
+  explanation   String    @db.Text
+  
+  difficulty    Int       // 1-5
+  points        Int       // IQ points awarded
+  
+  // Relations
+  results       QuizResult[]
+  
+  createdAt     DateTime  @default(now())
+  
+  @@map("quizzes")
+}
+
+model QuizResult {
+  id            String    @id @default(cuid())
+  
+  userId        String
+  user          User      @relation(fields: [userId], references: [id])
+  quizId        String
+  quiz          Quiz      @relation(fields: [quizId], references: [id])
+  
+  isCorrect     Boolean
+  timeSpent     Int       // seconds
+  pointsEarned  Int
+  
+  createdAt     DateTime  @default(now())
+  
+  @@map("quiz_results")
+}
+
+model UserActivity {
+  id            String    @id @default(cuid())
+  
+  userId        String
+  user          User      @relation(fields: [userId], references: [id])
+  
+  activityType  ActivityType
+  details       Json?     // Flexible field for activity-specific data
+  pointsEarned  Int       @default(0)
+  
+  createdAt     DateTime  @default(now())
+  
+  @@index([userId])
+  @@index([activityType])
+  @@map("user_activities")
+}
+
+enum ActivityType {
+  VIEW_PROJECTION
+  READ_EXPLANATION
+  COMPLETE_QUIZ
+  READ_NARRATIVE
+  SHARE_CONTENT
+  DAILY_VISIT
+}
+
+// ============================================
+// USER PREFERENCES
+// ============================================
+
+model Favorite {
+  id            String    @id @default(cuid())
+  
+  userId        String
+  user          User      @relation(fields: [userId], references: [id])
+  
+  entityType    FavoriteType
+  entityId      String    // Player ID, Team ID, etc.
+  
+  createdAt     DateTime  @default(now())
+  
+  @@unique([userId, entityType, entityId])
+  @@map("favorites")
+}
+
+enum FavoriteType {
+  PLAYER
+  TEAM
+}

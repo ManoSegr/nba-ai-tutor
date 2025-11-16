@@ -1,0 +1,839 @@
+[
+  {
+    "player_name": "Trae Young",
+    "team": "ATL",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Young (knee) will be re-evaluated in four weeks, ESPN's Shams Charania reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "501710"
+  },
+  {
+    "player_name": "Xavier Tillman",
+    "team": "BOS",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Tillman (personal) Justin Turpin of WEEI.com Friday against Orlando.",
+    "game_date": "2025-11-07",
+    "espn_id": "502497"
+  },
+  {
+    "player_name": "Jayson Tatum",
+    "team": "BOS",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "The Celtics have not ruled Tatum (Achilles) out for the 2025-26 season, ESPN's Shams Charania reported on the Pat McAfee Show on Thursday.",
+    "game_date": "2025-11-07",
+    "espn_id": "498462"
+  },
+  {
+    "player_name": "Drake Powell",
+    "team": "BKN",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Powell (ankle) is out for Friday's game against the Pistons, C.J. Holmes of the New York Daily News reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "502505"
+  },
+  {
+    "player_name": "Terance Mann",
+    "team": "BKN",
+    "position": "G",
+    "injury_status": 1,
+    "injury_description": "Mann (shoulder) is probable for Friday's game against the Pistons, C.J. Holmes of the New York Daily News reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "502504"
+  },
+  {
+    "player_name": "Cam Thomas",
+    "team": "BKN",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Thomas (hamstring) is out for Friday's game against the Pistons, C.J. Holmes of the New York Daily News reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "502501"
+  },
+  {
+    "player_name": "Haywood Highsmith",
+    "team": "BKN",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Highsmith (knee) experienced swelling during rehab and will re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "499881"
+  },
+  {
+    "player_name": "Grant Williams",
+    "team": "CHA",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Williams (knee) is out for Friday's game against the Heat.",
+    "game_date": "2025-11-07",
+    "espn_id": "502508"
+  },
+  {
+    "player_name": "Josh Green",
+    "team": "CHA",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Green (shoulder) is out for Friday's game against the Heat.",
+    "game_date": "2025-11-07",
+    "espn_id": "502507"
+  },
+  {
+    "player_name": "Collin Sexton",
+    "team": "CHA",
+    "position": "G",
+    "injury_status": 1,
+    "injury_description": "Sexton (neck) is probable for Friday's game against the Heat.",
+    "game_date": "2025-11-07",
+    "espn_id": "502503"
+  },
+  {
+    "player_name": "LaMelo Ball",
+    "team": "CHA",
+    "position": "G",
+    "injury_status": 1,
+    "injury_description": "Ball (ankle) is questionable for Friday's game against the Heat.",
+    "game_date": "2025-11-07",
+    "espn_id": "502502"
+  },
+  {
+    "player_name": "Brandon Miller",
+    "team": "CHA",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "The Hornets announced Monday that Miller (shoulder) will be re-evaluated in about two weeks.",
+    "game_date": "2025-11-07",
+    "espn_id": "501959"
+  },
+  {
+    "player_name": "Ayo Dosunmu",
+    "team": "CHI",
+    "position": "G",
+    "injury_status": 1,
+    "injury_description": "Dosunmu (quadriceps) is questionable for Friday's game against the Bucks.",
+    "game_date": "2025-11-07",
+    "espn_id": "502490"
+  },
+  {
+    "player_name": "Coby White",
+    "team": "CHI",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "The Bulls hope White (calf) will be able to make his season debut in the next few weeks, Cody Westerlund of 670TheScore.com reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "502177"
+  },
+  {
+    "player_name": "Zach Collins",
+    "team": "CHI",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Collins will be sidelined for at least four weeks due to a left wrist fracture, Mike McGraw of the Chicago Daily Herald reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "-26319"
+  },
+  {
+    "player_name": "Lonzo Ball",
+    "team": "CLE",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Ball (knee) is out for Friday's game against Washington.",
+    "game_date": "2025-11-07",
+    "espn_id": "502518"
+  },
+  {
+    "player_name": "Dean Wade",
+    "team": "CLE",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Wade (eye) is out for Friday's game against the Wizards.",
+    "game_date": "2025-11-07",
+    "espn_id": "502517"
+  },
+  {
+    "player_name": "De'Andre Hunter",
+    "team": "CLE",
+    "position": "F",
+    "injury_status": 1,
+    "injury_description": "Hunter (illness) is probable to play Friday against the Wizards.",
+    "game_date": "2025-11-07",
+    "espn_id": "502516"
+  },
+  {
+    "player_name": "Max Strus",
+    "team": "CLE",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Strus (foot) is no longer wearing a walking boot on Tuesday, but still has a lengthy recovery process ahead, Chris Fedor of The Cleveland Plain Dealer reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "497842"
+  },
+  {
+    "player_name": "Dante Exum",
+    "team": "DAL",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Exum (knee) is out for Friday's game against the Grizzlies.",
+    "game_date": "2025-11-07",
+    "espn_id": "502527"
+  },
+  {
+    "player_name": "Anthony Davis",
+    "team": "DAL",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Davis (calf) is unlikely to play in Friday's game against Memphis.",
+    "game_date": "2025-11-07",
+    "espn_id": "502512"
+  },
+  {
+    "player_name": "Dereck Lively II",
+    "team": "DAL",
+    "position": "C",
+    "injury_status": 3,
+    "injury_description": "Head coach Jason Kidd said Wednesday that Lively (knee) is doing on-court work and will hopefully be back by next week, Christian Clark of the Athletic reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "502361"
+  },
+  {
+    "player_name": "Kyrie Irving",
+    "team": "DAL",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "At Media Day on Monday, Mavericks head coach Jason Kidd refuted the report that Irving (knee) is ahead of schedule in his recovery, Christian Clark reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "497797"
+  },
+  {
+    "player_name": "Zeke Nnaji",
+    "team": "DEN",
+    "position": "F",
+    "injury_status": 1,
+    "injury_description": "Nnaji is probable for Friday's game against the Warriors due to a right ankle sprain.",
+    "game_date": "2025-11-07",
+    "espn_id": "502531"
+  },
+  {
+    "player_name": "Marcus Sasser",
+    "team": "DET",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Sasser (hip) is out for Friday's game against the Nets.",
+    "game_date": "2025-11-07",
+    "espn_id": "502523"
+  },
+  {
+    "player_name": "Caris LeVert",
+    "team": "DET",
+    "position": "G",
+    "injury_status": 1,
+    "injury_description": "LeVert is questionable for Friday's game against the Nets due to left knee soreness.",
+    "game_date": "2025-11-07",
+    "espn_id": "502521"
+  },
+  {
+    "player_name": "Tobias Harris",
+    "team": "DET",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Harris (ankle) is out for Friday's game against the Nets.",
+    "game_date": "2025-11-07",
+    "espn_id": "502514"
+  },
+  {
+    "player_name": "Jaden Ivey",
+    "team": "DET",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "The Pistons announced Thursday that Ivey underwent an arthroscopic procedure to relieve right knee discomfort and will be re-evaluated in four weeks.",
+    "game_date": "2025-11-07",
+    "espn_id": "499399"
+  },
+  {
+    "player_name": "Draymond Green",
+    "team": "GSW",
+    "position": "F",
+    "injury_status": 1,
+    "injury_description": "Green (ribs) is probable for Friday's game against the Nuggets.",
+    "game_date": "2025-11-07",
+    "espn_id": "502513"
+  },
+  {
+    "player_name": "Jimmy Butler III",
+    "team": "GSW",
+    "position": "F",
+    "injury_status": 1,
+    "injury_description": "Butler (back) is questionable to play against the Nuggets on Friday.",
+    "game_date": "2025-11-07",
+    "espn_id": "502511"
+  },
+  {
+    "player_name": "Stephen Curry",
+    "team": "GSW",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Curry (illness) is out for Friday's game against the Nuggets.",
+    "game_date": "2025-11-07",
+    "espn_id": "502510"
+  },
+  {
+    "player_name": "De'Anthony Melton",
+    "team": "GSW",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Golden State assigned Melton to the Santa Cruz Warriors before recalling him Friday.",
+    "game_date": "2025-11-07",
+    "espn_id": "501626"
+  },
+  {
+    "player_name": "Dorian Finney-Smith",
+    "team": "HOU",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Finney-Smith (ankle) is out for Friday's game against the Spurs.",
+    "game_date": "2025-11-07",
+    "espn_id": "502525"
+  },
+  {
+    "player_name": "Steven Adams",
+    "team": "HOU",
+    "position": "C",
+    "injury_status": 1,
+    "injury_description": "Adams (hip) is questionable for Friday's game against the Spurs.",
+    "game_date": "2025-11-07",
+    "espn_id": "502524"
+  },
+  {
+    "player_name": "Fred VanVleet",
+    "team": "HOU",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "VanVleet suffered a torn ACL and may be out for the entire 2025-26 campaign, Shams Charania of ESPN reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "497641"
+  },
+  {
+    "player_name": "Johnny Furphy",
+    "team": "IND",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Furphy is set to miss at least the next five games for the Pacers, Alex Golden of the 'Setting the Pace' podcast reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "502332"
+  },
+  {
+    "player_name": "Quenton Jackson",
+    "team": "IND",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Pacers head coach Rick Carlisle said that Jackson (hamstring) will be out for \"a while,\" as he's set to miss at least the next five games for Indiana, Alex Golden of the 'Setting the Pace' podcast reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "502329"
+  },
+  {
+    "player_name": "Bennedict Mathurin",
+    "team": "IND",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Mathurin (toe) won't play Wednesday against the Nets.",
+    "game_date": "2025-11-07",
+    "espn_id": "502142"
+  },
+  {
+    "player_name": "Andrew Nembhard",
+    "team": "IND",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Nembhard (shoulder) will not play Wednesday against the Nets.",
+    "game_date": "2025-11-07",
+    "espn_id": "502141"
+  },
+  {
+    "player_name": "Obi Toppin",
+    "team": "IND",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Toppin will undergo surgery to place a screw in his right foot Monday, Dustin Dopirak of The Indianapolis Star reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "501547"
+  },
+  {
+    "player_name": "Kam Jones",
+    "team": "IND",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Jones (back) will be sidelined through Nov. 9, Tony East of WTHR Channel 13 Indianapolis reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "499370"
+  },
+  {
+    "player_name": "T.J. McConnell",
+    "team": "IND",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "McConnell (hamstring) is expected to miss at least one month of action, Tony East of WTHR Channel 13 Indianapolis reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "498466"
+  },
+  {
+    "player_name": "Tyrese Haliburton",
+    "team": "IND",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Haliburton will miss the entire 2025-26 season while recovering from surgery on his right Achilles tendon, Shams Charania of ESPN reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "495747"
+  },
+  {
+    "player_name": "Kobe Sanders",
+    "team": "LAC",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Sanders (knee) has been ruled out for Thursday's game against the Suns, independent NBA writer Justin Russo reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "502355"
+  },
+  {
+    "player_name": "Jordan Miller",
+    "team": "LAC",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Miller (hamstring) will remain on the inactive list for Thursday's game in Phoenix, independent NBA writer Justin Russo reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "502353"
+  },
+  {
+    "player_name": "James Harden",
+    "team": "LAC",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Harden (personal) has been ruled out for Thursday's game against the Suns, Joey Linn of SI.com reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "502349"
+  },
+  {
+    "player_name": "Kawhi Leonard",
+    "team": "LAC",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Leonard (ankle) has been ruled out for Thursday's game against the Suns, Joey Linn of SI.com reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "502346"
+  },
+  {
+    "player_name": "LeBron James",
+    "team": "LAL",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "ESPN's Shams Charania reported Thursday that James (back) has been cleared for contact basketball activities.",
+    "game_date": "2025-11-07",
+    "espn_id": "502483"
+  },
+  {
+    "player_name": "Austin Reaves",
+    "team": "LAL",
+    "position": "G",
+    "injury_status": 1,
+    "injury_description": "Reaves (groin) has been ruled out for Wednesday's game against the Spurs, Thuc Nhi Nguyen of the Los Angeles Times reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "-27129"
+  },
+  {
+    "player_name": "Maxi Kleber",
+    "team": "LAL",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Kleber (oblique) has been ruled out for Wednesday's game against the Spurs, NBA reporter Jovan Buha reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "502189"
+  },
+  {
+    "player_name": "Adou Thiero",
+    "team": "LAL",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "The Lakers recalled Thiero (knee) from their G League affiliate South Bay Lakers on Saturday, Ryan Ward of LakersNation.com reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "501732"
+  },
+  {
+    "player_name": "Gabe Vincent",
+    "team": "LAL",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Vincent (ankle) is expected to miss two to four weeks, Shams Charania of ESPN reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "501020"
+  },
+  {
+    "player_name": "Zach Edey",
+    "team": "MEM",
+    "position": "C",
+    "injury_status": 3,
+    "injury_description": "Edey (ankle), who was recalled from the G League's Memphis Hustle to the Grizzlies on Wednesday, is out for Friday's game against the Mavericks.",
+    "game_date": "2025-11-07",
+    "espn_id": "502533"
+  },
+  {
+    "player_name": "Ty Jerome",
+    "team": "MEM",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "The Grizzlies announced Monday that Jerome (calf) will be re-evaluated in four weeks.",
+    "game_date": "2025-11-07",
+    "espn_id": "499926"
+  },
+  {
+    "player_name": "Scotty Pippen Jr.",
+    "team": "MEM",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Pippen will undergo a procedure for a left big toe injury and will be re-evaluated in 12 weeks, ESPN's Shams Charania reported Saturday.",
+    "game_date": "2025-11-07",
+    "espn_id": "499784"
+  },
+  {
+    "player_name": "Brandon Clarke",
+    "team": "MEM",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Clarke will undergo a procedure to address knee synovitis and will be re-evaluated in six weeks, Shams Charania of ESPNreports.",
+    "game_date": "2025-11-07",
+    "espn_id": "-25463"
+  },
+  {
+    "player_name": "Bam Adebayo",
+    "team": "MIA",
+    "position": "C",
+    "injury_status": 3,
+    "injury_description": "Adebayo (toe) won't play in Friday's game against the Hornets, Ira Winderman of the South Florida Sun Sentinel reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "502494"
+  },
+  {
+    "player_name": "Terry Rozier",
+    "team": "MIA",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "The NBA placed Rozier on immediate leave from the Heat on Thursday, ESPN's Shams Charania reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "500317"
+  },
+  {
+    "player_name": "Tyler Herro",
+    "team": "MIA",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Herro (foot/ankle) said Tuesday that he's ahead of schedule in his recovery and expects to be back in 8-12 weeks, Wes Goldberg of the Locked On Podcast Network reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "497855"
+  },
+  {
+    "player_name": "Taurean Prince",
+    "team": "MIL",
+    "position": "F",
+    "injury_status": 1,
+    "injury_description": "Prince is questionable for Friday's game against the Bulls due to a neck strain.",
+    "game_date": "2025-11-07",
+    "espn_id": "502534"
+  },
+  {
+    "player_name": "Kevin Porter Jr.",
+    "team": "MIL",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "The Bucks announced that Porter underwent surgery on his right knee meniscus injury Monday, Eric Nehm of The Athletic reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "502314"
+  },
+  {
+    "player_name": "Terrence Shannon Jr.",
+    "team": "MIN",
+    "position": "G",
+    "injury_status": 1,
+    "injury_description": "Shannon is questionable for Friday's game against Utah with left foot soreness.",
+    "game_date": "2025-11-07",
+    "espn_id": "502532"
+  },
+  {
+    "player_name": "Anthony Edwards",
+    "team": "MIN",
+    "position": "G",
+    "injury_status": 1,
+    "injury_description": "Edwards is questionable for Friday's game against the Jazz due to a right hamstring injury.",
+    "game_date": "2025-11-07",
+    "espn_id": "502520"
+  },
+  {
+    "player_name": "Jordan Poole",
+    "team": "NOP",
+    "position": "G",
+    "injury_status": 1,
+    "injury_description": "Poole (knee) has been ruled out for Wednesday's game against the Mavericks.",
+    "game_date": "2025-11-07",
+    "espn_id": "-27120"
+  },
+  {
+    "player_name": "Yves Missi",
+    "team": "NOP",
+    "position": "C",
+    "injury_status": 1,
+    "injury_description": "Missi (illness) won't play Wednesday against the Mavericks.",
+    "game_date": "2025-11-07",
+    "espn_id": "-27119"
+  },
+  {
+    "player_name": "Zion Williamson",
+    "team": "NOP",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "The Pelicans announced Tuesday that Williamson will miss at least one week due to a strained left hamstring.",
+    "game_date": "2025-11-07",
+    "espn_id": "502139"
+  },
+  {
+    "player_name": "Dejounte Murray",
+    "team": "NOP",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "ESPN's Shams Charania reported Wednesday that Murray (Achilles) could return right after New Years, according to Pelicans Film Room.",
+    "game_date": "2025-11-07",
+    "espn_id": "497702"
+  },
+  {
+    "player_name": "Aaron Wiggins",
+    "team": "OKC",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Wiggins won't play Friday against the Kings due to an adductor strain, Clemente Almanza of USA Today reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "502546"
+  },
+  {
+    "player_name": "Luguentz Dort",
+    "team": "OKC",
+    "position": "G",
+    "injury_status": 1,
+    "injury_description": "Dort (shoulder) is questionable for Friday's game against the Kings, Clemente Almanza of USA Today reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "502544"
+  },
+  {
+    "player_name": "Jalen Williams",
+    "team": "OKC",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "The Thunder announced Friday that Williams (wrist) will be re-evaluated in 10-to-14 days, Tim Bontemps of ESPN.com reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "501539"
+  },
+  {
+    "player_name": "Nikola Topic",
+    "team": "OKC",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Topic has been diagnosed with testicular cancer, Thunder general manager Sam Presti announced Thursday, Justin Martinez of The Oklahoman reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "501428"
+  },
+  {
+    "player_name": "Kenrich Williams",
+    "team": "OKC",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Williams (knee) will undergo surgery on his left knee Tuesday and will be re-evaluated in six to eight weeks, Justin Martinez of The Oklahoman reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "497831"
+  },
+  {
+    "player_name": "Thomas Sorber",
+    "team": "OKC",
+    "position": "C",
+    "injury_status": 3,
+    "injury_description": "The Thunder announced Friday that Sorber has sustained a torn ACL in his right knee during an offseason workout, NBA reporter Marc Stein reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "497569"
+  },
+  {
+    "player_name": "Moritz Wagner",
+    "team": "ORL",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Wagner (knee) won't play Friday against Boston.",
+    "game_date": "2025-11-07",
+    "espn_id": "502498"
+  },
+  {
+    "player_name": "Jared McCain",
+    "team": "PHI",
+    "position": "G",
+    "injury_status": 1,
+    "injury_description": "McCain (rest) will not play Wednesday against the Cavaliers.",
+    "game_date": "2025-11-07",
+    "espn_id": "-27115"
+  },
+  {
+    "player_name": "Joel Embiid",
+    "team": "PHI",
+    "position": "C",
+    "injury_status": 1,
+    "injury_description": "Embiid (rest) will not play Wednesday against the Cavaliers.",
+    "game_date": "2025-11-07",
+    "espn_id": "-27110"
+  },
+  {
+    "player_name": "Dominick Barlow",
+    "team": "PHI",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Barlow (elbow) will not play Wednesday against the Cavaliers.",
+    "game_date": "2025-11-07",
+    "espn_id": "502309"
+  },
+  {
+    "player_name": "Paul George",
+    "team": "PHI",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "George (knee) will not play Wednesday against the Cavaliers.",
+    "game_date": "2025-11-07",
+    "espn_id": "502308"
+  },
+  {
+    "player_name": "Dillon Brooks",
+    "team": "PHX",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Brooks (groin) will not suit up for Thursday's game against the Clippers.",
+    "game_date": "2025-11-07",
+    "espn_id": "502360"
+  },
+  {
+    "player_name": "Blake Wesley",
+    "team": "POR",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Wesley underwent a successful procedure to repair a fracture of the fifth metatarsal base in his right foot Wednesday, and he's expected to be sidelined for 8-12 weeks, Brett Siegel of ClutchPoints.com reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "502372"
+  },
+  {
+    "player_name": "Matisse Thybulle",
+    "team": "POR",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Thybulle underwent surgery Friday to repair torn UCL in his left thumb and will miss 4-6 weeks.",
+    "game_date": "2025-11-07",
+    "espn_id": "501572"
+  },
+  {
+    "player_name": "Scoot Henderson",
+    "team": "POR",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "The Trail Blazers picked up Henderson's (hamstring) team option for 2026-27 on Tuesday, Joe Freeman of The Oregonian reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "499956"
+  },
+  {
+    "player_name": "Damian Lillard",
+    "team": "POR",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Lillard won't be back on the court for the 2025-26 season, as he made clear during an interview with YouTube influencer Speed on Wednesday.",
+    "game_date": "2025-11-07",
+    "espn_id": "497706"
+  },
+  {
+    "player_name": "Domantas Sabonis",
+    "team": "SAC",
+    "position": "F",
+    "injury_status": 1,
+    "injury_description": "Sabonis (ribs) is questionable for Friday's game against the Thunder, Jason Anderson of The Sacramento Bee reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "502542"
+  },
+  {
+    "player_name": "Keegan Murray",
+    "team": "SAC",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "The Kings signed Murray (thumb) to a five-year, $140 million rookie contract extension Wednesday, Shams Charania of ESPN reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "499298"
+  },
+  {
+    "player_name": "Kelly Olynyk",
+    "team": "SAS",
+    "position": "F",
+    "injury_status": 1,
+    "injury_description": "Olynyk (heel) is questionable to play in Friday's game against Houston, per NBA reporter Matthew Tynan.",
+    "game_date": "2025-11-07",
+    "espn_id": "502529"
+  },
+  {
+    "player_name": "Jeremy Sochan",
+    "team": "SAS",
+    "position": "F",
+    "injury_status": 1,
+    "injury_description": "Sochan (wrist) is questionable for Friday's game against Houston, NBA reporter Matthew Tynan reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "502528"
+  },
+  {
+    "player_name": "Luke Kornet",
+    "team": "SAS",
+    "position": "C",
+    "injury_status": 3,
+    "injury_description": "Kornet (ankle) won't be available for Friday's game against Houston, per NBA reporter Matthew Tynan.",
+    "game_date": "2025-11-07",
+    "espn_id": "502526"
+  },
+  {
+    "player_name": "De'Aaron Fox",
+    "team": "SAS",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Fox (hamstring) won't play in Friday's game against Houston, NBA reporter Matthew Tynan reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "502519"
+  },
+  {
+    "player_name": "Dylan Harper",
+    "team": "SAS",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Harper is set to be out for multiple weeks due to a strained left calf, Shams Charania of ESPN reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "501958"
+  },
+  {
+    "player_name": "Walker Kessler",
+    "team": "UTA",
+    "position": "C",
+    "injury_status": 3,
+    "injury_description": "Kessler will undergo left shoulder surgery and will miss the remainder of the 2025-26 season, Tony Jones of The Athletic reports.",
+    "game_date": "2025-11-07",
+    "espn_id": "502311"
+  },
+  {
+    "player_name": "Georges Niang",
+    "team": "UTA",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Niang (foot) will not play against the Suns on Friday, as expected.",
+    "game_date": "2025-11-07",
+    "espn_id": "501510"
+  },
+  {
+    "player_name": "Bilal Coulibaly",
+    "team": "WAS",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Coulibaly (lower leg) is out for Friday's game against the Cavaliers.",
+    "game_date": "2025-11-07",
+    "espn_id": "502515"
+  }
+]

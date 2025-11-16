@@ -1,0 +1,952 @@
+[
+  {
+    "player_name": "Steven Adams",
+    "team": "HOU",
+    "position": "C",
+    "injury_status": 1,
+    "injury_description": "Hip (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "3445"
+  },
+  {
+    "player_name": "Bam Adebayo",
+    "team": "MIA",
+    "position": "C",
+    "injury_status": 3,
+    "injury_description": "Toe (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "4153"
+  },
+  {
+    "player_name": "LaMelo Ball",
+    "team": "CHA",
+    "position": "G",
+    "injury_status": 1,
+    "injury_description": "Ankle (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "5151"
+  },
+  {
+    "player_name": "Lonzo Ball",
+    "team": "CLE",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Knee (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "4110"
+  },
+  {
+    "player_name": "Dominick Barlow",
+    "team": "PHI",
+    "position": "C",
+    "injury_status": 3,
+    "injury_description": "Elbow (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "5670"
+  },
+  {
+    "player_name": "Dillon Brooks",
+    "team": "PHX",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Groin (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "4125"
+  },
+  {
+    "player_name": "Jimmy Butler",
+    "team": "GSW",
+    "position": "F",
+    "injury_status": 1,
+    "injury_description": "Back (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "3231"
+  },
+  {
+    "player_name": "Brandon Clarke",
+    "team": "MEM",
+    "position": "C",
+    "injury_status": 3,
+    "injury_description": "Knee (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "4819"
+  },
+  {
+    "player_name": "Zach Collins",
+    "team": "CHI",
+    "position": "C",
+    "injury_status": 3,
+    "injury_description": "Wrist (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "4162"
+  },
+  {
+    "player_name": "Bilal Coulibaly",
+    "team": "WAS",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Lower Leg (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "5945"
+  },
+  {
+    "player_name": "Stephen Curry",
+    "team": "GSW",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Illness (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "3014"
+  },
+  {
+    "player_name": "Anthony Davis",
+    "team": "DAL",
+    "position": "C",
+    "injury_status": 2,
+    "injury_description": "Calf (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "3297"
+  },
+  {
+    "player_name": "Luguentz Dort",
+    "team": "OKC",
+    "position": "F",
+    "injury_status": 1,
+    "injury_description": "Shoulder (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "4808"
+  },
+  {
+    "player_name": "Ayo Dosunmu",
+    "team": "CHI",
+    "position": "G",
+    "injury_status": 1,
+    "injury_description": "Quadriceps (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "5337"
+  },
+  {
+    "player_name": "Nikola Durisic",
+    "team": "ATL",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Elbow (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "5993"
+  },
+  {
+    "player_name": "Zach Edey",
+    "team": "MEM",
+    "position": "C",
+    "injury_status": 3,
+    "injury_description": "Ankle (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "6263"
+  },
+  {
+    "player_name": "Anthony Edwards",
+    "team": "MIN",
+    "position": "G",
+    "injury_status": 1,
+    "injury_description": "Hamstring (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "5110"
+  },
+  {
+    "player_name": "Joel Embiid",
+    "team": "PHI",
+    "position": "C",
+    "injury_status": 1,
+    "injury_description": "Knee (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "3572"
+  },
+  {
+    "player_name": "Dante Exum",
+    "team": "DAL",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Knee (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "3568"
+  },
+  {
+    "player_name": "Dorian Finney-Smith",
+    "team": "HOU",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Ankle (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "3911"
+  },
+  {
+    "player_name": "De'Aaron Fox",
+    "team": "SAS",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Hamstring (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "4116"
+  },
+  {
+    "player_name": "Johnny Furphy",
+    "team": "IND",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Ankle (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "6272"
+  },
+  {
+    "player_name": "Paul George",
+    "team": "PHI",
+    "position": "F",
+    "injury_status": 2,
+    "injury_description": "Knee (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "3114"
+  },
+  {
+    "player_name": "Draymond Green",
+    "team": "GSW",
+    "position": "C",
+    "injury_status": 1,
+    "injury_description": "Ribs (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "3299"
+  },
+  {
+    "player_name": "Josh Green",
+    "team": "CHA",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Shoulder (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "5192"
+  },
+  {
+    "player_name": "Tyrese Haliburton",
+    "team": "IND",
+    "position": "G",
+    "injury_status": 4,
+    "injury_description": "Achilles (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "5114"
+  },
+  {
+    "player_name": "James Harden",
+    "team": "LAC",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Personal (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "3018"
+  },
+  {
+    "player_name": "Dylan Harper",
+    "team": "SAS",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Calf (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "6549"
+  },
+  {
+    "player_name": "Tobias Harris",
+    "team": "DET",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Ankle (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "3211"
+  },
+  {
+    "player_name": "Scoot Henderson",
+    "team": "POR",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Hamstring (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "5377"
+  },
+  {
+    "player_name": "Tyler Herro",
+    "team": "MIA",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Ankle (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "4780"
+  },
+  {
+    "player_name": "Haywood Highsmith",
+    "team": "BKN",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Knee (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "4583"
+  },
+  {
+    "player_name": "De'Andre Hunter",
+    "team": "CLE",
+    "position": "F",
+    "injury_status": 1,
+    "injury_description": "Illness (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "4776"
+  },
+  {
+    "player_name": "Kyrie Irving",
+    "team": "DAL",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Knee (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "3186"
+  },
+  {
+    "player_name": "Jaden Ivey",
+    "team": "DET",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Knee (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "5696"
+  },
+  {
+    "player_name": "Quenton Jackson",
+    "team": "IND",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Hamstring (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "5755"
+  },
+  {
+    "player_name": "LeBron James",
+    "team": "LAL",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Back (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "2344"
+  },
+  {
+    "player_name": "Ty Jerome",
+    "team": "MEM",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Calf (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "4774"
+  },
+  {
+    "player_name": "Kam Jones",
+    "team": "IND",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Back (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "6565"
+  },
+  {
+    "player_name": "Walker Kessler",
+    "team": "UTA",
+    "position": "C",
+    "injury_status": 4,
+    "injury_description": "Shoulder (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "5644"
+  },
+  {
+    "player_name": "Maxi Kleber",
+    "team": "LAL",
+    "position": "C",
+    "injury_status": 2,
+    "injury_description": "Oblique (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "3658"
+  },
+  {
+    "player_name": "Luke Kornet",
+    "team": "SAS",
+    "position": "C",
+    "injury_status": 3,
+    "injury_description": "Ankle (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "4151"
+  },
+  {
+    "player_name": "Kawhi Leonard",
+    "team": "LAC",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Ankle (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "3195"
+  },
+  {
+    "player_name": "Caris LeVert",
+    "team": "DET",
+    "position": "G",
+    "injury_status": 1,
+    "injury_description": "Knee (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "3914"
+  },
+  {
+    "player_name": "Damian Lillard",
+    "team": "POR",
+    "position": "G",
+    "injury_status": 4,
+    "injury_description": "Achilles (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "3304"
+  },
+  {
+    "player_name": "Dereck Lively",
+    "team": "DAL",
+    "position": "C",
+    "injury_status": 3,
+    "injury_description": "Knee (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "5904"
+  },
+  {
+    "player_name": "Terance Mann",
+    "team": "BKN",
+    "position": "G",
+    "injury_status": 1,
+    "injury_description": "Shoulder (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "4860"
+  },
+  {
+    "player_name": "Bennedict Mathurin",
+    "team": "IND",
+    "position": "F",
+    "injury_status": 2,
+    "injury_description": "Toe (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "5698"
+  },
+  {
+    "player_name": "Jared McCain",
+    "team": "PHI",
+    "position": "G",
+    "injury_status": 1,
+    "injury_description": "Knee (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "6266"
+  },
+  {
+    "player_name": "T.J. McConnell",
+    "team": "IND",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Hamstring (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "3760"
+  },
+  {
+    "player_name": "De'Anthony Melton",
+    "team": "GSW",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Knee (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "4368"
+  },
+  {
+    "player_name": "Brandon Miller",
+    "team": "CHA",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Shoulder (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "5896"
+  },
+  {
+    "player_name": "Jordan Miller",
+    "team": "LAC",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Hamstring (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "6018"
+  },
+  {
+    "player_name": "Yves Missi",
+    "team": "NOP",
+    "position": "C",
+    "injury_status": 1,
+    "injury_description": "Illness (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "6268"
+  },
+  {
+    "player_name": "Monte Morris",
+    "team": "IND",
+    "position": "G",
+    "injury_status": 1,
+    "injury_description": "Calf (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "4135"
+  },
+  {
+    "player_name": "Dejounte Murray",
+    "team": "NOP",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Achilles (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "3856"
+  },
+  {
+    "player_name": "Keegan Murray",
+    "team": "SAC",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Thumb (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "5699"
+  },
+  {
+    "player_name": "Andrew Nembhard",
+    "team": "IND",
+    "position": "G",
+    "injury_status": 2,
+    "injury_description": "Shoulder (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "5679"
+  },
+  {
+    "player_name": "Georges Niang",
+    "team": "UTA",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Foot (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "3917"
+  },
+  {
+    "player_name": "Zeke Nnaji",
+    "team": "DEN",
+    "position": "C",
+    "injury_status": 1,
+    "injury_description": "Ankle (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "5123"
+  },
+  {
+    "player_name": "Kelly Olynyk",
+    "team": "SAS",
+    "position": "C",
+    "injury_status": 1,
+    "injury_description": "Heel (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "3443"
+  },
+  {
+    "player_name": "Scotty Pippen",
+    "team": "MEM",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Toe (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "5685"
+  },
+  {
+    "player_name": "Jordan Poole",
+    "team": "NOP",
+    "position": "G",
+    "injury_status": 1,
+    "injury_description": "Knee (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "4791"
+  },
+  {
+    "player_name": "Kevin Porter",
+    "team": "MIL",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Knee (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "4773"
+  },
+  {
+    "player_name": "Drake Powell",
+    "team": "BKN",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Ankle (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "6610"
+  },
+  {
+    "player_name": "Taurean Prince",
+    "team": "MIL",
+    "position": "F",
+    "injury_status": 1,
+    "injury_description": "Neck (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "3858"
+  },
+  {
+    "player_name": "Austin Reaves",
+    "team": "LAL",
+    "position": "G",
+    "injury_status": 1,
+    "injury_description": "Groin (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "5334"
+  },
+  {
+    "player_name": "Terry Rozier",
+    "team": "MIA",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Not Injury Related (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "3736"
+  },
+  {
+    "player_name": "Domantas Sabonis",
+    "team": "SAC",
+    "position": "C",
+    "injury_status": 1,
+    "injury_description": "Ribs (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "3865"
+  },
+  {
+    "player_name": "Kobe Sanders",
+    "team": "LAC",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Knee (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "6619"
+  },
+  {
+    "player_name": "Marcus Sasser",
+    "team": "DET",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Hip (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "5962"
+  },
+  {
+    "player_name": "Collin Sexton",
+    "team": "CHA",
+    "position": "G",
+    "injury_status": 1,
+    "injury_description": "Neck (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "4412"
+  },
+  {
+    "player_name": "Terrence Shannon",
+    "team": "MIN",
+    "position": "F",
+    "injury_status": 1,
+    "injury_description": "Foot (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "6278"
+  },
+  {
+    "player_name": "Jeremy Sochan",
+    "team": "SAS",
+    "position": "F",
+    "injury_status": 1,
+    "injury_description": "Wrist (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "5702"
+  },
+  {
+    "player_name": "Thomas Sorber",
+    "team": "OKC",
+    "position": "C",
+    "injury_status": 4,
+    "injury_description": "Knee (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "6544"
+  },
+  {
+    "player_name": "Max Strus",
+    "team": "CLE",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Foot (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "4947"
+  },
+  {
+    "player_name": "Jayson Tatum",
+    "team": "BOS",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Achilles (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "4108"
+  },
+  {
+    "player_name": "Adou Thiero",
+    "team": "LAL",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Knee (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "6578"
+  },
+  {
+    "player_name": "Cam Thomas",
+    "team": "BKN",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Hamstring (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "5360"
+  },
+  {
+    "player_name": "Matisse Thybulle",
+    "team": "POR",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Thumb (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "4802"
+  },
+  {
+    "player_name": "Xavier Tillman",
+    "team": "BOS",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Personal (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "5290"
+  },
+  {
+    "player_name": "Nikola Topic",
+    "team": "OKC",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Groin (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "6256"
+  },
+  {
+    "player_name": "Obi Toppin",
+    "team": "IND",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Foot (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "5109"
+  },
+  {
+    "player_name": "Fred VanVleet",
+    "team": "HOU",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Knee (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "3935"
+  },
+  {
+    "player_name": "Gabe Vincent",
+    "team": "LAL",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Ankle (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "4631"
+  },
+  {
+    "player_name": "Dean Wade",
+    "team": "CLE",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Eye (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "4893"
+  },
+  {
+    "player_name": "Moritz Wagner",
+    "team": "ORL",
+    "position": "C",
+    "injury_status": 3,
+    "injury_description": "Knee (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "4389"
+  },
+  {
+    "player_name": "Blake Wesley",
+    "team": "POR",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Foot (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "5652"
+  },
+  {
+    "player_name": "Coby White",
+    "team": "CHI",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Calf (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "4801"
+  },
+  {
+    "player_name": "Aaron Wiggins",
+    "team": "OKC",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Thigh (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "5412"
+  },
+  {
+    "player_name": "Jalen Williams",
+    "team": "OKC",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Wrist (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "5687"
+  },
+  {
+    "player_name": "Kenrich Williams",
+    "team": "OKC",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Knee (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "4462"
+  },
+  {
+    "player_name": "Grant Williams",
+    "team": "CHA",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Knee (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "4814"
+  },
+  {
+    "player_name": "Zion Williamson",
+    "team": "NOP",
+    "position": "F",
+    "injury_status": 3,
+    "injury_description": "Hamstring (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "4777"
+  },
+  {
+    "player_name": "Trae Young",
+    "team": "ATL",
+    "position": "G",
+    "injury_status": 3,
+    "injury_description": "Knee (Return: <i>Subscribers Only</i>)",
+    "game_date": "2025-11-07",
+    "return_date": "<i>Subscribers Only</i>",
+    "rotowire_id": "4369"
+  }
+]
